@@ -3,5 +3,3 @@
 <p style="text-align: center;"><span style="font-family:georgia,serif">When&nbsp;<em>Mona Lisa&nbsp;</em>meets&nbsp;<em>Starry Night&nbsp;</em>in a&nbsp;<a href="http://googleresearch.blogspot.com/2015/06/inceptionism-going-deeper-into-neural.html">DeepDream</a>...</span></p>
 
 <p style="text-align: center;"><span style="font-family:georgia,serif"><img alt="" src="https://raw.githubusercontent.com/legel/dream-gallery/master/dreams/transformed/leonardo_davinci_1-van_gogh_14.jpg" /></span></p>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ejAgy0uhdHM" frameborder="0" allowfullscreen></iframe>
